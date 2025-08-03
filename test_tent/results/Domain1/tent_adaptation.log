@@ -1,0 +1,31 @@
+--- Epoch 1/10 ---
+Cup Dice: 0.8010±0.1182, Disc Dice: 0.9350±0.0237
+Cup ASSD: 13.0495±6.7877, Disc ASSD: 7.5351±2.7895
+New best model at epoch 1 with average Dice: 0.8680
+--- Epoch 2/10 ---
+Cup Dice: 0.8224±0.1187, Disc Dice: 0.9125±0.0283
+Cup ASSD: 11.4977±6.1926, Disc ASSD: 10.8290±4.3009
+--- Epoch 3/10 ---
+Cup Dice: 0.8353±0.1178, Disc Dice: 0.8902±0.0401
+Cup ASSD: 10.6254±5.8633, Disc ASSD: 14.1223±5.9631
+--- Epoch 4/10 ---
+Cup Dice: 0.8423±0.1199, Disc Dice: 0.8691±0.0452
+Cup ASSD: 10.1283±5.5018, Disc ASSD: 19.2965±9.2025
+--- Epoch 5/10 ---
+Cup Dice: 0.8462±0.1232, Disc Dice: 0.8438±0.0551
+Cup ASSD: 9.7979±5.3542, Disc ASSD: 25.2904±13.4080
+--- Epoch 6/10 ---
+Cup Dice: 0.8452±0.1331, Disc Dice: 0.8122±0.0743
+Cup ASSD: 10.0540±5.9424, Disc ASSD: 31.4856±16.6300
+--- Epoch 7/10 ---
+Cup Dice: 0.8407±0.1463, Disc Dice: 0.7786±0.0916
+Cup ASSD: 10.4167±6.7895, Disc ASSD: 37.7292±17.7350
+--- Epoch 8/10 ---
+Cup Dice: 0.8318±0.1563, Disc Dice: 0.7413±0.1078
+Cup ASSD: 11.1622±7.5573, Disc ASSD: 41.8366±17.9830
+--- Epoch 9/10 ---
+Cup Dice: 0.8217±0.1643, Disc Dice: 0.7088±0.1219
+Cup ASSD: 12.1592±8.6173, Disc ASSD: 45.0274±18.7282
+--- Epoch 10/10 ---
+Cup Dice: 0.8100±0.1720, Disc Dice: 0.6855±0.1310
+Cup ASSD: 13.1515±9.2489, Disc ASSD: 47.0196±19.1160
